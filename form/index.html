@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+    body{
+         background-color: rgb(176, 118, 118);
+         
+    }
+
+    #container{
+      display: flex;
+      flex-direction: column;
+      gap: 4rem;
+    }
+
+    .signup{
+        display: flex;
+        flex-direction: column;
+        width: 100vw;
+        /* height: 200px; */
+        gap: 10px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .login{
+        display: flex;
+        flex-direction: column;
+         width: 400px;
+        /* height: 200px; */
+        gap: 10px;
+
+    }
+
+    .signupInput{
+        padding: 0.5rem;
+        width: 20rem;
+        border: 1px solid white;
+        border-radius: 10px;
+    }
+
+    #signUpBtn{
+        padding: 0.5rem;
+        background-color: red;
+        border: 1px solid gray;
+        border-radius: 10px;
+        color: white;
+    }
+
+    .loginInput{
+        padding: 0.5rem;
+        width: 20rem;
+        border: 1px solid white;
+        border-radius: 10px;
+    }
+
+    .login{
+        display: flex;
+        flex-direction: column;
+        width: 100vw;
+        gap: 10px;
+        justify-content: center;
+        align-items: center;
+        /* display: none; */
+    }
+
+    #loginBtn{
+        padding: 0.5rem;
+        background-color: red;
+        border: 1px solid gray;
+        border-radius: 10px;
+        color: white;
+        width: 60px;
+    }
+
+    label{
+        margin-right: 260px;
+        
+    }
+
+</style>
+<body>
+    <div id="container">
+        <!-- signup  -->
+         <div class="signup">
+             <h2>Sign up</h2>
+             <label >User Name</label>
+             <input type="text" , placeholder="Full Name" id="fullName" class="signupInput" required>
+             <label>Email Id</label>
+             <input type="email", placeholder="Email" class="signupInput" id="emailId" required>
+             <label>Location</label>
+             <input type="text" placeholder="city" class="signupInput" id="city" >
+            <label>Contact No.</label>
+             <input type="number" placeholder="Contact no." class="signupInput" id="contact">
+            <label>Password</label>
+             <input type="password" placeholder="Password" class="signupInput" id="password" required>
+         
+             <button id="signUpBtn" type="submit">Sign Up</button>
+             <p>Already have an account? <a id="showLogin" style="color: white;">Login here</a></p>
+         </div>
+
+         <!-- login  -->
+          <div class="login" >
+            <h2>Login</h2>
+            <input type="email" placeholder="Email" class="loginInput" id="loginEmailId" required>
+            <input type="password"class="loginInput" placeholder="Password" id="loginPassword" required>
+            <button id="loginBtn" type="submit" class="loginInput">Login</button>
+            <p>Dont have an account? <a id="showSignup" style="color: white;">Signup here</a></p>
+          </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>

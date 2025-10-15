@@ -6,8 +6,6 @@
 // }
 // console.log(a);
 
-import { log } from "console";
-
 
 // valiables -> let , const, var
 
@@ -35,8 +33,7 @@ import { log } from "console";
 // }
 
 // ------ternary operator-------
-// age > 18 ? console.log("old enough" ) : console.log("too young");
-
+// age > 18 ? console.log("old enough") : console.log("too young");
 
 // ------- For Loop ------
 // for(let i=0; i<10; i++){
@@ -91,9 +88,9 @@ import { log } from "console";
 // fruits.pop();
 // fruits.push("kiwi")
 // let x = fruits.shift();// return element that is removed
-// // console.log(x);
+// console.log(x);
 // let y = fruits.unshift("Govava") // return new length of array
-// // console.log(y);
+// console.log(y);
 // fruits.copyWithin(3,1);
 // console.log(fruits);
 
@@ -112,5 +109,58 @@ import { log } from "console";
 // const date = new Date();
 // console.log(date);
 
-let x = 7 + "sumit";
-console.log( typeof x);
+// let x = 7 + "sumit";
+// console.log( typeof x);
+// console.log(x)
+console.log( typeof ("2" + 3)); 
+
+
+
+
+// function text(){
+//     const input = document.getElementById("text");
+//     console.log(input.value);
+// }
+
+// const input = document.getElementById("text");
+//  const para = document.createElement('p')
+// input.addEventListener( "input" , () => {
+   
+//     para.textContent = input.value;
+//     console.log(input.value);
+// })
+
+//  console.log(input.parentNode);
+//  input.parentNode.appendChild(para);
+
+ 
+    
+
+// const names = [ "Alex" , "Sam"]
+// const changeInNames = names.map( function(name){
+//    return name.toUpperCase();
+// })
+// console.log(changeInNames);
+
+
+
+// Write a function that takes an object and returns an array of its keys.
+const obj = {
+               a:1,
+               b:2
+            };
+
+const arr = [];
+function converter(x){
+  for(const [key , value] of Object.entries(x)){
+    console.log( `${key} : ${value}` );
+    arr.push(key);
+    // arr.push(value);
+ }
+}
+
+// for(const [key , value] of Object.entries(person1)){
+//     console.log( `${key} : ${value}` );
+//  }
+converter(obj);
+console.log(arr);

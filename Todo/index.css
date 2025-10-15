@@ -1,0 +1,56 @@
+
+body{
+     background-color: gray;
+}
+
+.container{
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    margin-left: 500px;
+    max-width: 800px;
+    margin-top: 2rem;  
+}
+
+#btn{
+    color: black;
+    height: 2rem;
+    width: 4rem;
+    font-size: medium;
+    font-weight: bold;  
+}
+
+#input{
+     height: 1.6rem;
+     width: 15rem;
+}
+
+li{
+    color: white;
+    margin-top: 10px;
+    display: flex;
+    width: 14rem;
+   justify-content: center;
+   font-size: large ;
+   border: 1px solid black;
+   border-radius: 6px;
+   /* border-width: 10p; */
+   padding: 10px;   
+   /* display: flex; */
+}
+
+div div{
+    margin-left: 500px;
+    display: flex;
+    flex-direction: column;
+}
+
+div div button{
+    background-color: 
+}
+
+.todoClass{
+    display: inline;
+    /* height: 3rem; */
+    /* margin-top: 1rem; */
+}

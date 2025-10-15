@@ -1,0 +1,25 @@
+
+.container{
+
+ display: flex;
+ flex-direction: column;
+   
+}
+.btn{
+    width: 200px;
+}
+
+.parent{
+    /* color: aqua; */
+    border: 1px solid black;
+}
+
+.p{
+    border: 1px solid red;
+  margin: 10px;
+  padding: 5px;
+  width: 80px;
+  height: 60px;
+  box-sizing: border-box;
+}
+
